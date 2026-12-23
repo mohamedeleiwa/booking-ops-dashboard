@@ -33,7 +33,7 @@ export default function Chart({ data }: { data: DayStat[] }) {
   }, [data]);
 
   return (
-    <figure className="chart" aria-label={`Weekly revenue chart, peak ${formatEUR(Math.max(...data.map((d) => d.revenue)))}`}>
+    <figure className="chart" aria-label={`Umsatzdiagramm der Woche, Höchstwert ${formatEUR(Math.max(...data.map((d) => d.revenue)))}`}>
       <svg viewBox={`0 0 ${W} ${H}`} role="img">
         <defs>
           <linearGradient id="chartLine" x1="0" y1="0" x2="1" y2="0">
@@ -54,7 +54,7 @@ export default function Chart({ data }: { data: DayStat[] }) {
         {points.map((p) => (
           <g key={p.label}>
             <circle className="chart-dot" cx={p.x} cy={p.y} r="5" fill="#0b0d1f" stroke="#00ffa3" strokeWidth="2.5">
-              <title>{`${p.label}: ${p.bookings} bookings · ${formatEUR(p.revenue)}`}</title>
+              <title>{`${p.label}: ${p.bookings} Buchungen · ${formatEUR(p.revenue)}`}</title>
             </circle>
             <text x={p.x} y={H - 6} textAnchor="middle" className="chart-label">{p.label}</text>
           </g>

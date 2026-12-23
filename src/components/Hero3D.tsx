@@ -159,7 +159,7 @@ export default function Hero3D() {
   }, [fallback]);
 
   if (fallback) {
-    return <div className="hero3d hero3d--fallback" role="img" aria-label="Abstract glowing booking orb illustration" />;
+    return <div className="hero3d hero3d--fallback" role="img" aria-label="Abstrakte leuchtende Buchungskugel" />;
   }
-  return <div className="hero3d" ref={mountRef} role="img" aria-label="Interactive 3D booking orb. Move your pointer to tilt it." />;
+  return <div className="hero3d" ref={mountRef} role="img" aria-label="Interaktive 3D-Buchungskugel. Bewegen Sie den Zeiger, um sie zu neigen." />;
 }

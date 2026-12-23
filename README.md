@@ -4,7 +4,9 @@
 
 A modern, powerful **React + TypeScript** operations dashboard for salons, restaurants and clinics — combining glassmorphism, animated gradient light, **interactive Three.js 3D** and **GSAP motion** with a real booking workflow.
 
-**Live demo:** https://mohamedeleiwa.github.io/booking-ops-dashboard/
+**Live demo (German UI / deutsche Benutzeroberfläche):** https://mohamedeleiwa.github.io/booking-ops-dashboard/
+
+> Die Live-Demo ist vollständig auf Deutsch lokalisiert, inklusive Datums- und Zahlenformatierung (de-DE).
 
 > Concept portfolio project with realistic sample data. No real bookings, payments or customer data are processed. Booking changes persist only in your browser via `localStorage`.
 
